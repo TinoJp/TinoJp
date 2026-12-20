@@ -2,7 +2,7 @@ import html
 
 # Keep the ASCII artwork as individual Python strings so quote characters
 # inside the artwork can never terminate the string accidentally.
-ascii_art = "\\n".join([
+ascii_art = "\n".join([
     "",
     "",
     "",
@@ -64,7 +64,7 @@ ascii_art = "\\n".join([
     "",
     "'''",
     "",
-    "lines = ascii_art.strip(\"\\n\").splitlines()",
+    "lines = ascii_art.strip(\"\n\").splitlines()",
     "",
     "# Keep character widths consistent",
     "width = max(len(line) for line in lines)",
@@ -108,9 +108,9 @@ svg = f\'''<svg xmlns="http://www.w3.org/2000/svg"
 
 for i, line in enumerate(lines):
     safe_line = html.escape(line)
-    svg += f'<tspan x="{padding}" y="{padding + (i + 1) * line_height}">{safe_line}</tspan>\\n'
+    svg += f'<tspan x="{padding}" y="{padding + (i + 1) * line_height}">{safe_line}</tspan>\n'
 
-svg += "</text>\\n</svg>"
+svg += "</text>\n</svg>"
 
 with open("ascii_profile.svg", "w", encoding="utf-8") as file:
     file.write(svg)
