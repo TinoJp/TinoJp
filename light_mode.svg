@@ -15,7 +15,7 @@
   <g fill="#24292f">
     <text x="360" y="40">augustine@tinojp -—————————————————————</text>
     <text x="360" y="72"><tspan fill="#953800">OS</tspan>: ......................... <tspan fill="#0a3069">Kali Linux, Ubuntu</tspan></text>
-    <text x="360" y="97"><tspan fill="#953800">Uptime</tspan>: ................... <tspan id="uptime_data" fill="#0a3069">calculating...</tspan></text>
+    <text x="360" y="97"><tspan fill="#953800">Uptime</tspan>: ................... <tspan id="uptime_data" fill="#0a3069">1 year, 4 months, 13 days</tspan></text>
     <text x="360" y="122"><tspan fill="#953800">Education</tspan>: ............. <tspan fill="#0a3069">Computer Engineering · DIT</tspan></text>
     <text x="360" y="147"><tspan fill="#953800">IDE</tspan>: ......................... <tspan fill="#0a3069">VS Code</tspan></text>
     <text x="360" y="172"><tspan fill="#953800">Focus</tspan>: ..................... <tspan fill="#0a3069">Backend · Cybersecurity</tspan></text>
