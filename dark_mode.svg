@@ -34,6 +34,6 @@
 
     <text x="360" y="464">- GitHub Stats -—————————————————————————————————</text>
     <text x="360" y="491"><tspan fill="#ffa657">Repos</tspan>: <tspan id="repo_data" fill="#a5d6ff">10</tspan>  |  <tspan fill="#ffa657">Stars</tspan>: <tspan id="star_data" fill="#a5d6ff">0</tspan>  |  <tspan fill="#ffa657">Followers</tspan>: <tspan id="follower_data" fill="#a5d6ff">1</tspan></text>
-    <text x="360" y="516"><tspan fill="#ffa657">Contributions (1 year)</tspan>: <tspan id="contribution_data" fill="#a5d6ff">83+</tspan></text>
+    <text x="360" y="516"><tspan fill="#ffa657">Contributions (1 year)</tspan>: <tspan id="contribution_data" fill="#a5d6ff">85</tspan></text>
   </g>
 </svg>
