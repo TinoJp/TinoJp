@@ -2,7 +2,7 @@
 import html
 
 # Paste your ASCII art between the triple quotes
-ascii_art = r"""
+ascii_art = r'''
 
 
 
@@ -62,7 +62,7 @@ ascii_art = r"""
   "~_}t\-}c0Zp{                                 '`",I!il!l;:;Il!!iil!>`        'OhahbkkZ0kpOwkpZZwZz
 _?-|t{]{[\xOwb/                                 '`":IllllIIIll!ii!!il          fdakhkkkJYZwZQOqpmmqZ
 
-"""
+'''
 
 lines = ascii_art.strip("\n").splitlines()
 
