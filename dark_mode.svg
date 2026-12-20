@@ -89,7 +89,8 @@
 
     
     <a href="https://augustinejp.is-a.dev/" target="_blank">
-      <text x="492" y="480" text-anchor="middle" fill="#79c0ff" font-size="14">For more info, visit my portfolio</text>
+      <text x="492" y="470" text-anchor="middle" fill="#79c0ff" font-size="14">For more info, visit my portfolio</text>
+      <text x="492" y="490" text-anchor="middle" fill="#79c0ff" font-size="14">https://augustinejp.is-a.dev/</text>
     </a>
   </g>
 </svg>
