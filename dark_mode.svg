@@ -70,19 +70,22 @@
   </g>
   <g fill="#c9d1d9">
     <text x="360" y="40">augustine@tinojp -—————————————————————</text>
-    <text x="360" y="72"><tspan fill="#ffa657">OS</tspan>: ......................... <tspan fill="#a5d6ff">Kali Linux, Ubuntu</tspan></text>
+    <text x="360" y="72"><tspan fill="#ffa657">OS</tspan>: ......................... <tspan fill="#a5d6ff">Windows, Linux</tspan></text>
     <text x="360" y="97"><tspan fill="#ffa657">Uptime</tspan>: ................... <tspan id="uptime_data" fill="#a5d6ff">1 year, 4 months, 13 days</tspan></text>
     <text x="360" y="122"><tspan fill="#ffa657">Education</tspan>: ............. <tspan fill="#a5d6ff">Computer Engineering · DIT</tspan></text>
     <text x="360" y="147"><tspan fill="#ffa657">IDE</tspan>: ......................... <tspan fill="#a5d6ff">VS Code</tspan></text>
     <text x="360" y="172"><tspan fill="#ffa657">Focus</tspan>: ..................... <tspan fill="#a5d6ff">Backend · Cybersecurity</tspan></text>
 
-    <text x="360" y="218">- Languages &amp; Technologies -————————————————————</text>
-    <text x="360" y="245"><tspan fill="#ffa657">Languages</tspan>: ............. <tspan fill="#a5d6ff">Java, Python, JavaScript</tspan></text>
-    <text x="360" y="270"><tspan fill="#ffa657">Web &amp; Data</tspan>: ............. <tspan fill="#a5d6ff">TypeScript, SQL</tspan></text>
+    <text x="360" y="218">- Tech Stack -————————————————————————————</text>
+    <text x="360" y="245"><tspan fill="#ffa657">Languages.Frontend</tspan>: <tspan fill="#a5d6ff">JavaScript, TypeScript</tspan></text>
+    <text x="360" y="270"><tspan fill="#ffa657">Languages.Backend</tspan>: <tspan fill="#a5d6ff">Java, Python</tspan></text>
+    <text x="360" y="295"><tspan fill="#ffa657">Technologies</tspan>: <tspan fill="#a5d6ff">Spring Boot, REST APIs</tspan></text>
+    <text x="360" y="320"><tspan fill="#ffa657">Databases</tspan>: <tspan fill="#a5d6ff">PostgreSQL, MySQL</tspan></text>
+    <text x="360" y="345"><tspan fill="#ffa657">Tools</tspan>: <tspan fill="#a5d6ff">Git, GitHub, Docker, VS Code</tspan></text>
 
-    <text x="360" y="316">- Contact -————————————————————————————</text>
-    <text x="360" y="343"><tspan fill="#ffa657">Email</tspan>: ................ <tspan fill="#a5d6ff">johnaugustine900@gmail.com</tspan></text>
-    <text x="360" y="368"><tspan fill="#ffa657">GitHub</tspan>: ............... <tspan fill="#a5d6ff">github.com/TinoJp</tspan></text>
+    <text x="360" y="390">- Contacts -————————————————————————————</text>
+    <text x="360" y="417"><tspan fill="#ffa657">Email</tspan>: <tspan fill="#a5d6ff">johnaugustine900@gmail.com</tspan></text>
+    <text x="360" y="442"><tspan fill="#ffa657">GitHub</tspan>: <tspan fill="#a5d6ff">github.com/TinoJp</tspan></text>
     
 
     
