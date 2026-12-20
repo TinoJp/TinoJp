@@ -3,7 +3,35 @@
   <defs><clipPath id="portraitCliplight"><rect x="48" y="40" width="270" height="330" rx="8" /></clipPath></defs>
   <rect width="985" height="500" rx="16" fill="#f6f8fa" />
   <rect x="44" y="36" width="278" height="338" rx="10" fill="#eaeef2" stroke="#d0d7de" stroke-width="3" />
-  <image x="48" y="40" width="270" height="330" href="https://avatars.githubusercontent.com/u/225129326?v=4" clip-path="url(#portraitCliplight)" preserveAspectRatio="xMidYMid slice" image-rendering="pixelated" />
+  <g font-family="Consolas, monospace" font-size="7.4" fill="#0969da" xml:space="preserve" clip-path="url(#portraitCliplight)">
+    <text x="53" y="62"><tspan x="53" dy="0">                 .:::::::.</tspan>
+    <tspan x="53" dy="10.6">              .::#########::.</tspan>
+    <tspan x="53" dy="10.6">             :###############:</tspan>
+    <tspan x="53" dy="10.6">            :#######..#########:</tspan>
+    <tspan x="53" dy="10.6">           :#######    ##########:</tspan>
+    <tspan x="53" dy="10.6">           :######      #########:</tspan>
+    <tspan x="53" dy="10.6">           :######  @   ##########:</tspan>
+    <tspan x="53" dy="10.6">           :######      #########:</tspan>
+    <tspan x="53" dy="10.6">            :#####  ..  ########:</tspan>
+    <tspan x="53" dy="10.6">             :####      ######:</tspan>
+    <tspan x="53" dy="10.6">              :###      ####:</tspan>
+    <tspan x="53" dy="10.6">               :##  ..  ##:</tspan>
+    <tspan x="53" dy="10.6">                :########:</tspan>
+    <tspan x="53" dy="10.6">               .##########.</tspan>
+    <tspan x="53" dy="10.6">              :############:</tspan>
+    <tspan x="53" dy="10.6">             :##############:</tspan>
+    <tspan x="53" dy="10.6">            :####        ####:</tspan>
+    <tspan x="53" dy="10.6">           :####          ####:</tspan>
+    <tspan x="53" dy="10.6">          :####            ####:</tspan>
+    <tspan x="53" dy="10.6">         :####              ####:</tspan>
+    <tspan x="53" dy="10.6">        :####                ####:</tspan>
+    <tspan x="53" dy="10.6">       :####                  ####:</tspan>
+    <tspan x="53" dy="10.6">      :####                    ####:</tspan>
+    <tspan x="53" dy="10.6">     :####                      ####:</tspan>
+    <tspan x="53" dy="10.6">    :####                        ####:</tspan>
+    <tspan x="53" dy="10.6">   :##############################:</tspan>
+    <tspan x="53" dy="10.6">   :##############################:</tspan></text>
+  </g>
   <g fill="#24292f">
     <text x="56" y="405">augustine@tinojp</text>
   </g>
