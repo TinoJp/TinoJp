@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="985" height="530" font-family="Consolas, monospace" font-size="15">
+  <defs>
+    <clipPath id="avatarClipLight"><circle cx="170" cy="145" r="112" /></clipPath>
+  </defs>
+  <rect width="985" height="530" rx="16" fill="#f6f8fa" />
+  <circle cx="170" cy="145" r="116" fill="#eaeef2" stroke="#d0d7de" stroke-width="3" />
+  <image x="58" y="33" width="224" height="224" href="https://avatars.githubusercontent.com/u/225129326?v=4" clip-path="url(#avatarClipLight)" preserveAspectRatio="xMidYMid slice" />
+  <g fill="#24292f">
+    <text x="56" y="300">augustine@tinojp</text>
+  </g>
+  <g fill="#0969da">
+    <text x="56" y="328">Computer Engineering Student</text>
+    <text x="56" y="353">Backend Developer</text>
+    <text x="56" y="378">Cybersecurity Enthusiast</text>
+  </g>
+  <g fill="#24292f">
+    <text x="360" y="40">augustine@tinojp -—————————————————————</text>
+    <text x="360" y="72"><tspan fill="#953800">OS</tspan>: ......................... <tspan fill="#0a3069">Linux, Windows</tspan></text>
+    <text x="360" y="97"><tspan fill="#953800">Uptime</tspan>: ................... <tspan id="uptime_data" fill="#0a3069">1 year, 4 months, 13 days</tspan></text>
+    <text x="360" y="122"><tspan fill="#953800">Host</tspan>: ...................... <tspan fill="#0a3069">Dar es Salaam Institute of Technology</tspan></text>
+    <text x="360" y="147"><tspan fill="#953800">IDE</tspan>: ......................... <tspan fill="#0a3069">VS Code, Cursor</tspan></text>
+    <text x="360" y="172"><tspan fill="#953800">Role</tspan>: ........................ <tspan fill="#0a3069">Backend Developer</tspan></text>
+
+    <text x="360" y="218">- Languages &amp; Technologies -————————————————————</text>
+    <text x="360" y="245"><tspan fill="#953800">Programming</tspan>: .......... <tspan fill="#0a3069">Java, Python, JavaScript, C++</tspan></text>
+    <text x="360" y="270"><tspan fill="#953800">Web &amp; Data</tspan>: ............. <tspan fill="#0a3069">TypeScript, SQL, HTML, CSS</tspan></text>
+
+    <text x="360" y="316">- Contact -—————————————————————————————————————</text>
+    <text x="360" y="343"><tspan fill="#953800">Email</tspan>: ................ <tspan fill="#0a3069">johnaugustine900@gmail.com</tspan></text>
+    <text x="360" y="368"><tspan fill="#953800">GitHub</tspan>: ............... <tspan fill="#0a3069">github.com/TinoJp</tspan></text>
+    <text x="360" y="393"><tspan fill="#953800">LinkedIn</tspan>: ............. <tspan fill="#0a3069">Augustine John</tspan></text>
+    <text x="360" y="418"><tspan fill="#953800">Website</tspan>: .............. <tspan fill="#0a3069">augustinejp.is-a.dev</tspan></text>
+
+    <text x="360" y="464">- GitHub Stats -—————————————————————————————————</text>
+    <text x="360" y="491"><tspan fill="#953800">Repos</tspan>: <tspan id="repo_data" fill="#0a3069">10</tspan>  |  <tspan fill="#953800">Stars</tspan>: <tspan id="star_data" fill="#0a3069">0</tspan>  |  <tspan fill="#953800">Followers</tspan>: <tspan id="follower_data" fill="#0a3069">1</tspan></text>
+    <text x="360" y="516"><tspan fill="#953800">Contributions (1 year)</tspan>: <tspan id="contribution_data" fill="#0a3069">83+</tspan></text>
+  </g>
+</svg>
